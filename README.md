@@ -1,0 +1,1 @@
+Version simple du Mastermind afin de travailler sur la comparaison de deux listes et l'import randint. 
